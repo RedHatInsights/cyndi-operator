@@ -1,6 +1,32 @@
 Cyndi Operator
 ==============
 
+> [!WARNING]
+> **This repository has been archived and is no longer maintained.**
+>
+> As of 2026-12-01, this project is read-only. No further updates, bug fixes, or security patches will be released, and issues and pull requests are no longer monitored.
+
+### Why was it archived?
+
+The project has been superseded by simpler solution, and there are better maintained operators for the same need.
+
+### What should I use instead?
+
+We recommend **[Debezium](https://debezium.io)**, an open-source change data capture (CDC) platform that streams database changes through Kafka.
+
+Getting started: see the [Debezium documentation](https://debezium.io/documentation/).
+
+### Can I still use the code?
+
+Yes. The code remains available. You're welcome to fork it and continue development.
+
+### Security issues
+
+This project will not receive security fixes. Please don't use it directly, fork it and update to latest first.
+
+---
+
+
 OpenShift operator that manages [Cyndi Pipelines](https://consoledot.pages.redhat.com/docs/dev/services/inventory.html#cyndi), i.e. data syndication between [Host-based Inventory](https://consoledot.pages.redhat.com/docs/dev/services/inventory.html) and application databases.
 
 A syndication pipeline consumes events from the [Inventory Event Interface](https://consoledot.pages.redhat.com/docs/dev/services/inventory.html#_event_interface) and materializes them in the target database.
